@@ -174,5 +174,6 @@ section-order = [
 [[tool.ty.overrides]]
 include = ["csp_benchmarks/benchmarks/bench_baselib.py", "csp_benchmarks/benchmarks/bench_core.py"]
 [tool.ty.overrides.rules]
-invalid-return-type = "ignore"
+invalid-explicit-return = "ignore"
+invalid-implicit-return = "ignore"
 unsupported-operator = "ignore"
