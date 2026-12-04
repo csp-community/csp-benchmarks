@@ -106,7 +106,7 @@ publish: dist  ## publish python assets
 ##############
 # BENCHMARKS #
 ##############
-.PHONY: benchmark benchmark-quick benchmark-list benchmark-local benchmark-publish benchmark-view benchmark-import-asv
+.PHONY: benchmark benchmark-quick benchmark-list benchmark-local benchmark-publish benchmark-view
 
 BENCHED_MACHINE_ARG := $(if $(MACHINE),--machine $(MACHINE),)
 
@@ -126,9 +126,6 @@ benchmark-publish:  ## generate viewable website of benchmark results
 
 benchmark-view: benchmark-publish  ## view the website of benchmark results
 	python -m benched serve build/benchmarks --port 8000 --open
-
-benchmark-import-asv: ## import historical ASV results once
-	python -m csp_benchmarks.import_asv_history
 
 #########
 # CLEAN #

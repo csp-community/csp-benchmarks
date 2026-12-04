@@ -91,21 +91,7 @@ The runner creates a machine, prepares the selected Python environment, invokes 
 same Make target, downloads results, and optionally commits them. It does not ask
 Benched to create environments or install CSP versions.
 
-## Import historical ASV results
-
-The ASV configuration and result documents remain only for this repository's
-one-time migration. Importing them through the CSP mapping keeps historical samples
-on the same 95 benchmark identities used by the pytest suite:
-
-```bash
-make benchmark-import-asv
-make benchmark-publish
-```
-
-The import is idempotent. New benchmark execution never invokes ASV.
-
 ## Results
 
 Canonical Benched run documents are stored beneath `csp_benchmarks/benched-results`.
-Legacy ASV documents remain in `csp_benchmarks/results` for one-time import. The
-published report is available at <https://csp-community.github.io/csp-benchmarks/>.
+The published report is available at <https://csp-community.github.io/csp-benchmarks/>.
