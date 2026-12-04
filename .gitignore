@@ -155,8 +155,6 @@ emsdk
 /outputs/
 /multirun/
 
-# ASV (airspeed velocity) benchmarks
-.asv/
 csp_benchmarks/csp-benchmarks
 csp_benchmarks/csp
 results_backup
