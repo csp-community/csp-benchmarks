@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T16:20:08.423621+00:00",
+  "generated_at": "2026-12-13T20:35:56.878589+00:00",
   "source_run_ids": [
     "asv-d99e06af65fd7bf76f3e0e05",
     "asv-d70b4e34d0664d64890c74da",
@@ -53,7 +53,8 @@
     "69564356de1848baa8bd8d1580b5296b",
     "ecc8b81ff1fa41a4bca47d8651e91f2d",
     "f6ed558d980b424e955b9a7a515e9c06",
-    "c19a678927e747ed857d2dd372679c52"
+    "c19a678927e747ed857d2dd372679c52",
+    "4d74364b309e407882b49151203083de"
   ],
   "runs": [
     {
@@ -2429,6 +2430,50 @@
         "architecture": "x86_64",
         "labels": {}
       }
+    },
+    {
+      "run_id": "4d74364b309e407882b49151203083de",
+      "started_at": "2026-12-13T20:33:07.558979+00:00",
+      "status": "success",
+      "suite": {
+        "name": "csp-benchmarks",
+        "repository": "https://github.com/csp-community/csp-benchmarks",
+        "version": "0.1.0",
+        "revision": "2fff2f58b4ab3dcd1bb1df43d8507bd44eabbcd4",
+        "branch": "main",
+        "dirty": false,
+        "labels": {}
+      },
+      "subject": {
+        "name": "csp",
+        "repository": "https://github.com/Point72/csp",
+        "version": "0.19.1",
+        "revision": null,
+        "branch": null,
+        "dirty": null,
+        "labels": {}
+      },
+      "machine": {
+        "id": "hetzner-cx23",
+        "fingerprint": "a54abc2d44b7049c97736dd93bc645748c60374d24686ae39121bbb20293c047",
+        "metadata": {
+          "architecture": "x86_64",
+          "cpu_count": 2,
+          "memory_gib": 4.0,
+          "processor": "x86_64",
+          "release": "6.8.0-155-generic",
+          "system": "Linux"
+        },
+        "labels": {}
+      },
+      "environment": {
+        "fingerprint": "d3ddab56c7fc808e9bbace20c234dd1c4b633a74c34e0e1cc40e81efa39f254b",
+        "python_implementation": "CPython",
+        "python_version": "3.11.18",
+        "platform": "Linux",
+        "architecture": "x86_64",
+        "labels": {}
+      }
     }
   ],
   "benchmarks": [
@@ -3066,6 +3111,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0023013349999985167,
+            "mean": 0.0022417421971427333,
+            "min": 0.001422301999980391,
+            "max": 0.003453951000011557,
+            "ops": 446.08162404873053,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -3161,6 +3218,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -3800,6 +3869,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.002723823500005551,
+            "mean": 0.002837666910000678,
+            "min": 0.0015566170000056445,
+            "max": 0.00780409199998644,
+            "ops": 352.4021781681773,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -3895,6 +3976,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -4534,6 +4627,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0038377344999815932,
+            "mean": 0.0037804069677416087,
+            "min": 0.002432541999979776,
+            "max": 0.005239047999992863,
+            "ops": 264.52178522922196,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -4629,6 +4734,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -5268,6 +5385,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.002914660000016056,
+            "mean": 0.002771190865852568,
+            "min": 0.0017223239999850648,
+            "max": 0.003968053999983567,
+            "ops": 360.8556928800161,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -5363,6 +5492,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -6002,6 +6143,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.002215221500009079,
+            "mean": 0.002107187071429349,
+            "min": 0.0012579119999998056,
+            "max": 0.002732850000001008,
+            "ops": 474.5663133371823,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -6097,6 +6250,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -6736,6 +6901,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.010880407000001924,
+            "mean": 0.010749612432835304,
+            "min": 0.006403344000005973,
+            "max": 0.015089565000010907,
+            "ops": 93.02660967994,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -6831,6 +7008,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -7470,6 +7659,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.010519290499999556,
+            "mean": 0.011963619333331128,
+            "min": 0.006292651999984855,
+            "max": 0.08737434500000063,
+            "ops": 83.58674512603051,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -7565,6 +7766,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -8204,6 +8417,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.016219204000009313,
+            "mean": 0.0167139206057713,
+            "min": 0.00934781300000509,
+            "max": 0.02421680900002343,
+            "ops": 59.83036676952389,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -8299,6 +8524,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -8938,6 +9175,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.00758225750000463,
+            "mean": 0.007801726679347725,
+            "min": 0.0046565629999975044,
+            "max": 0.013095884999984264,
+            "ops": 128.17675382644993,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -9033,6 +9282,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -9672,6 +9933,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0031078180000179145,
+            "mean": 0.003500535538461939,
+            "min": 0.002209662000012713,
+            "max": 0.005890401999977257,
+            "ops": 285.67057497704445,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -9767,6 +10040,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -10406,6 +10691,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.08790882599998895,
+            "mean": 0.08953642933333425,
+            "min": 0.06466293400001177,
+            "max": 0.12115875700001766,
+            "ops": 11.168638368156389,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -10501,6 +10798,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -11140,6 +11449,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.06935294999999542,
+            "mean": 0.07386096339999995,
+            "min": 0.0503297239999938,
+            "max": 0.11570212600000218,
+            "ops": 13.538951483538336,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -11235,6 +11556,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -11874,6 +12207,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.14087568400000805,
+            "mean": 0.13608264680000276,
+            "min": 0.08980214400000364,
+            "max": 0.17143727900000272,
+            "ops": 7.348475529504324,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -11969,6 +12314,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -12608,6 +12965,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.05453911600001504,
+            "mean": 0.05800871161111508,
+            "min": 0.04376794899999936,
+            "max": 0.08398739899999441,
+            "ops": 17.238790040777072,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -12703,6 +13072,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -13342,6 +13723,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.01992128150001804,
+            "mean": 0.02110890978846177,
+            "min": 0.012114083000000164,
+            "max": 0.03426322899997558,
+            "ops": 47.373360823523186,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -13437,6 +13830,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -14076,6 +14481,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0009775709999928495,
+            "mean": 0.0010199091469377556,
+            "min": 0.0007118150000167134,
+            "max": 0.0015367679999940265,
+            "ops": 980.4794897687385,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -14171,6 +14588,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -14810,6 +15239,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0014972849999992377,
+            "mean": 0.0013765443973683563,
+            "min": 0.0008365540000170313,
+            "max": 0.002142734000017299,
+            "ops": 726.4567724163313,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -14905,6 +15346,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -15544,6 +15997,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.006734383999997817,
+            "mean": 0.006921540047055848,
+            "min": 0.004114850000007664,
+            "max": 0.009060887000003959,
+            "ops": 144.4765172492733,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -15639,6 +16104,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -16278,6 +16755,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.005516673000016681,
+            "mean": 0.006433560622047177,
+            "min": 0.0034399799999960123,
+            "max": 0.09592320600000903,
+            "ops": 155.43492301496292,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -16373,6 +16862,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -17012,6 +17513,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0468680685000038,
+            "mean": 0.04612283480000201,
+            "min": 0.03411484000000087,
+            "max": 0.05079573200001164,
+            "ops": 21.681234562797435,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -17107,6 +17620,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -17746,6 +18271,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.041347216999980674,
+            "mean": 0.04526586246154151,
+            "min": 0.03234442800001602,
+            "max": 0.06291611800000396,
+            "ops": 22.09170323109636,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -17841,6 +18378,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -18476,6 +19025,18 @@
             "min": 0.0010612070000206586,
             "max": 0.0023549769999817727,
             "ops": 583.1383050890742,
+            "peak_memory": null,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0014628104999871994,
+            "mean": 0.0014126766289597253,
+            "min": 0.0008601370000178576,
+            "max": 0.00205763299999262,
+            "ops": 707.8760839530456,
             "peak_memory": null,
             "value": null
           }
@@ -19115,6 +19676,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0021909589999609125,
+            "mean": 0.0021104914508398302,
+            "min": 0.0012134439999726965,
+            "max": 0.0033177309999814497,
+            "ops": 473.8232886951846,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -19748,6 +20321,18 @@
             "min": 0.005887430000029781,
             "max": 0.017906145999972978,
             "ops": 90.90104233365913,
+            "peak_memory": null,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.010179333499991117,
+            "mean": 0.010257647200004764,
+            "min": 0.005340269000043918,
+            "max": 0.016476192000027368,
+            "ops": 97.48824272290585,
             "peak_memory": null,
             "value": null
           }
@@ -20387,6 +20972,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0644012359999806,
+            "mean": 0.06951055555555286,
+            "min": 0.05557794899999635,
+            "max": 0.0922987630000307,
+            "ops": 14.386304238365636,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -20481,6 +21078,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -20579,6 +21188,18 @@
             "peak_memory": 1632923648.0,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
+            "value": null
+          }
         }
       ]
     },
@@ -20675,6 +21296,18 @@
             "peak_memory": 1632923648.0,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
+            "value": null
+          }
         }
       ]
     },
@@ -20769,6 +21402,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -21404,6 +22049,18 @@
             "min": 0.00104035900000099,
             "max": 0.003115842999989127,
             "ops": 621.3956382426626,
+            "peak_memory": null,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0014345120000029965,
+            "mean": 0.001421225880083724,
+            "min": 0.0009856080000076872,
+            "max": 0.0019655570000054468,
+            "ops": 703.6179216924268,
             "peak_memory": null,
             "value": null
           }
@@ -22043,6 +22700,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.00203911099998777,
+            "mean": 0.001953936059247754,
+            "min": 0.0011672700000531222,
+            "max": 0.002927999999997155,
+            "ops": 511.7874739386252,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -22676,6 +23345,18 @@
             "min": 0.005954618000032497,
             "max": 0.01586111000000301,
             "ops": 98.72439553470392,
+            "peak_memory": null,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.010954271000002791,
+            "mean": 0.010309637405405303,
+            "min": 0.005269946999987951,
+            "max": 0.015816359999973884,
+            "ops": 96.99662177019958,
             "peak_memory": null,
             "value": null
           }
@@ -23315,6 +23996,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.08275005150002812,
+            "mean": 0.08468288014286227,
+            "min": 0.0663500210000052,
+            "max": 0.10587099299999636,
+            "ops": 11.808762270638097,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -23409,6 +24102,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -23507,6 +24212,18 @@
             "peak_memory": 1632923648.0,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
+            "value": null
+          }
         }
       ]
     },
@@ -23603,6 +24320,18 @@
             "peak_memory": 1632923648.0,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
+            "value": null
+          }
         }
       ]
     },
@@ -23697,6 +24426,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -24333,6 +25074,18 @@
             "min": 0.003586135999967155,
             "max": 0.00803672000000688,
             "ops": 171.14443040859823,
+            "peak_memory": null,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.005527083999993465,
+            "mean": 0.005362953474105776,
+            "min": 0.003357167999979538,
+            "max": 0.007983293999984653,
+            "ops": 186.46441831508542,
             "peak_memory": null,
             "value": null
           }
@@ -24973,6 +25726,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0064078405000032035,
+            "mean": 0.006170371926605331,
+            "min": 0.0038337930000125198,
+            "max": 0.009617142000024614,
+            "ops": 162.06478505585906,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -25610,6 +26375,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.015691513000035684,
+            "mean": 0.015139815949153718,
+            "min": 0.008103769000001648,
+            "max": 0.020872695000036856,
+            "ops": 66.05100110585543,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -25705,6 +26482,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -25804,6 +26593,18 @@
             "peak_memory": 1632923648.0,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
+            "value": null
+          }
         }
       ]
     },
@@ -25899,6 +26700,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -26535,6 +27348,18 @@
             "min": 0.0362744319999706,
             "max": 0.0575833350000039,
             "ops": 22.19393807454872,
+            "peak_memory": null,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.034465839000006326,
+            "mean": 0.03729374392000409,
+            "min": 0.028213171000004422,
+            "max": 0.050453669000035006,
+            "ops": 26.814148832710984,
             "peak_memory": null,
             "value": null
           }
@@ -27175,6 +28000,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.04236902299999201,
+            "mean": 0.042564854523810765,
+            "min": 0.02757742500000404,
+            "max": 0.0615114590000303,
+            "ops": 23.493560854075053,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -27812,6 +28649,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.053291504999975814,
+            "mean": 0.05165807137499456,
+            "min": 0.03190607800001999,
+            "max": 0.06780983300001253,
+            "ops": 19.35805912576242,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -27907,6 +28756,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -28006,6 +28867,18 @@
             "peak_memory": 1632923648.0,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
+            "value": null
+          }
         }
       ]
     },
@@ -28101,6 +28974,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -28737,6 +29622,18 @@
             "min": 0.5293120780000322,
             "max": 0.6613559680000094,
             "ops": 1.651571202923962,
+            "peak_memory": null,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.35628477600005226,
+            "mean": 0.3702860248000093,
+            "min": 0.3405832349999969,
+            "max": 0.4471285530000273,
+            "ops": 2.70061501926814,
             "peak_memory": null,
             "value": null
           }
@@ -29377,6 +30274,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.4514127219999864,
+            "mean": 0.47179400080001416,
+            "min": 0.38369885100001966,
+            "max": 0.5811274580000259,
+            "ops": 2.119569130392321,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -30014,6 +30923,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.44200200099999165,
+            "mean": 0.4737825368000131,
+            "min": 0.41621398700004875,
+            "max": 0.5392330750000269,
+            "ops": 2.110672982491347,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -30109,6 +31030,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -30208,6 +31141,18 @@
             "peak_memory": 1632923648.0,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
+            "value": null
+          }
         }
       ]
     },
@@ -30303,6 +31248,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -30939,6 +31896,18 @@
             "min": 0.0022066559999984747,
             "max": 0.004739968999984967,
             "ops": 270.3316201419659,
+            "peak_memory": null,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.002945649999986699,
+            "mean": 0.0028741993733333655,
+            "min": 0.001821398999993562,
+            "max": 0.004575060000007625,
+            "ops": 347.9229761435253,
             "peak_memory": null,
             "value": null
           }
@@ -31579,6 +32548,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.009459526999989976,
+            "mean": 0.009150022900989612,
+            "min": 0.004504007000008414,
+            "max": 0.013317825000001449,
+            "ops": 109.28934395255405,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -32216,6 +33197,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.04707651549999525,
+            "mean": 0.04843983055555472,
+            "min": 0.033497082999986105,
+            "max": 0.06505716300000586,
+            "ops": 20.644168002468938,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -32311,6 +33304,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -32410,6 +33415,18 @@
             "peak_memory": 1632923648.0,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
+            "value": null
+          }
         }
       ]
     },
@@ -32505,6 +33522,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -33141,6 +34170,18 @@
             "min": 0.019225734000002603,
             "max": 0.025037423999975772,
             "ops": 43.67443775125133,
+            "peak_memory": null,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.018231979499987006,
+            "mean": 0.018233528590909934,
+            "min": 0.011212604999997211,
+            "max": 0.023765523999998095,
+            "ops": 54.8440196319727,
             "peak_memory": null,
             "value": null
           }
@@ -33781,6 +34822,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.06906164699999806,
+            "mean": 0.06881436042856949,
+            "min": 0.05696450100001016,
+            "max": 0.07745410200001857,
+            "ops": 14.531850529047894,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -34418,6 +35471,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.5511882170000035,
+            "mean": 0.5379691418000107,
+            "min": 0.4661133510000184,
+            "max": 0.5873403770000039,
+            "ops": 1.8588426775819582,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -34513,6 +35578,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -34612,6 +35689,18 @@
             "peak_memory": 1632923648.0,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
+            "value": null
+          }
         }
       ]
     },
@@ -34707,6 +35796,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -35343,6 +36444,18 @@
             "min": 0.19495754400000465,
             "max": 0.30877037299998733,
             "ops": 4.495715478623494,
+            "peak_memory": null,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.14091486399999553,
+            "mean": 0.1509280168333286,
+            "min": 0.12094788400000311,
+            "max": 0.19859049399997275,
+            "ops": 6.625675079957556,
             "peak_memory": null,
             "value": null
           }
@@ -35983,6 +37096,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.6494363700000179,
+            "mean": 0.6787497156000029,
+            "min": 0.6302532519999886,
+            "max": 0.7388937690000148,
+            "ops": 1.4732971182404364,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -36620,6 +37745,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 5.920960005000012,
+            "mean": 5.761380267600015,
+            "min": 5.104407732000027,
+            "max": 6.315963318000001,
+            "ops": 0.17356951868350884,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -36715,6 +37852,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -36814,6 +37963,18 @@
             "peak_memory": 1632923648.0,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
+            "value": null
+          }
         }
       ]
     },
@@ -36909,6 +38070,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -37545,6 +38718,18 @@
             "min": 0.0015944509999883394,
             "max": 0.003853763999984494,
             "ops": 351.19656511297416,
+            "peak_memory": null,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0027439734999887833,
+            "mean": 0.0026544304678215933,
+            "min": 0.0016085510000038994,
+            "max": 0.004151446999998143,
+            "ops": 376.72864749049853,
             "peak_memory": null,
             "value": null
           }
@@ -38185,6 +39370,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.005295969999991712,
+            "mean": 0.005244410105263634,
+            "min": 0.0029709880000154953,
+            "max": 0.011295405999987906,
+            "ops": 190.6792146167849,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -38822,6 +40019,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.03229848000000857,
+            "mean": 0.033307623199996785,
+            "min": 0.02043676499999947,
+            "max": 0.048240808000002744,
+            "ops": 30.02315698107503,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -38917,6 +40126,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -39016,6 +40237,18 @@
             "peak_memory": 1632923648.0,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
+            "value": null
+          }
         }
       ]
     },
@@ -39111,6 +40344,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -39747,6 +40992,18 @@
             "min": 0.00807867299999998,
             "max": 0.020604321999996955,
             "ops": 66.26296066986912,
+            "peak_memory": null,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.013429867500008186,
+            "mean": 0.013182684620690664,
+            "min": 0.0076006620000157454,
+            "max": 0.018097184999987803,
+            "ops": 75.85708289117883,
             "peak_memory": null,
             "value": null
           }
@@ -40387,6 +41644,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.02084066200001189,
+            "mean": 0.02174260669565095,
+            "min": 0.018772764000004827,
+            "max": 0.034833406000018385,
+            "ops": 45.992645408060675,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -41024,6 +42293,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.24360595699999976,
+            "mean": 0.2279806141999984,
+            "min": 0.17455118099999822,
+            "max": 0.26098285500000884,
+            "ops": 4.386337862581331,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -41119,6 +42400,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -41218,6 +42511,18 @@
             "peak_memory": 1632923648.0,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
+            "value": null
+          }
         }
       ]
     },
@@ -41313,6 +42618,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -41949,6 +43266,18 @@
             "min": 0.06912278000001493,
             "max": 0.2692453680000142,
             "ops": 6.594538274148244,
+            "peak_memory": null,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.11941111499999124,
+            "mean": 0.1340813502222223,
+            "min": 0.09569170599999666,
+            "max": 0.2201164159999962,
+            "ops": 7.458158784518733,
             "peak_memory": null,
             "value": null
           }
@@ -42589,6 +43918,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.3605219940000097,
+            "mean": 0.34446120599999974,
+            "min": 0.28872336000000587,
+            "max": 0.37959615599999097,
+            "ops": 2.9030845348663177,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -43226,6 +44567,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 2.5387707959999943,
+            "mean": 2.545005292999997,
+            "min": 2.5107789120000064,
+            "max": 2.585148228999998,
+            "ops": 0.39292649125347073,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -43321,6 +44674,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -43420,6 +44785,18 @@
             "peak_memory": 1632923648.0,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
+            "value": null
+          }
         }
       ]
     },
@@ -43515,6 +44892,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -44150,6 +45539,18 @@
             "min": 0.000966535000031854,
             "max": 0.002221388999998908,
             "ops": 638.1784947678453,
+            "peak_memory": null,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0012936089999868727,
+            "mean": 0.0013224365299152427,
+            "min": 0.0008229630000187171,
+            "max": 0.004660712999964289,
+            "ops": 756.1799582654388,
             "peak_memory": null,
             "value": null
           }
@@ -44789,6 +46190,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0019201965000092969,
+            "mean": 0.002098633895722236,
+            "min": 0.001270916999999372,
+            "max": 0.0060368050000079165,
+            "ops": 476.50045205042983,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -45422,6 +46835,18 @@
             "min": 0.008985745000018142,
             "max": 0.020158143999992717,
             "ops": 65.88812758912343,
+            "peak_memory": null,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.012668191500040393,
+            "mean": 0.012763269083331844,
+            "min": 0.007154296000010163,
+            "max": 0.019636797000032402,
+            "ops": 78.34983290495279,
             "peak_memory": null,
             "value": null
           }
@@ -46061,6 +47486,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.1107232719999729,
+            "mean": 0.10401009453332412,
+            "min": 0.06204668199995922,
+            "max": 0.14445089399998778,
+            "ops": 9.614451409613967,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -46155,6 +47592,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -46253,6 +47702,18 @@
             "peak_memory": 1632923648.0,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
+            "value": null
+          }
         }
       ]
     },
@@ -46349,6 +47810,18 @@
             "peak_memory": 1632923648.0,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
+            "value": null
+          }
         }
       ]
     },
@@ -46443,6 +47916,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -47082,6 +48567,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0023785934999978053,
+            "mean": 0.0023852245822351243,
+            "min": 0.0013686070000176187,
+            "max": 0.006969842999978937,
+            "ops": 419.2477335039576,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -47177,6 +48674,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -47816,6 +49325,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0020033899999702953,
+            "mean": 0.0018801081830220475,
+            "min": 0.0010887379999644509,
+            "max": 0.0025672870000335024,
+            "ops": 531.8842867821683,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -47911,6 +49432,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -48550,6 +50083,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.004093591000014385,
+            "mean": 0.0038031112967745126,
+            "min": 0.002127926000014213,
+            "max": 0.006551989000001868,
+            "ops": 262.9426072405817,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -48645,6 +50190,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -49284,6 +50841,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.009499892999997428,
+            "mean": 0.00960239677273142,
+            "min": 0.005720118999988699,
+            "max": 0.0159798650000198,
+            "ops": 104.140666509404,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -49379,6 +50948,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -50018,6 +51599,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.00840745449997371,
+            "mean": 0.008080282897955551,
+            "min": 0.004270630999997138,
+            "max": 0.012963450999961879,
+            "ops": 123.75804320576658,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -50113,6 +51706,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -50752,6 +52357,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.013450580999972317,
+            "mean": 0.013639859123077257,
+            "min": 0.007905375999996522,
+            "max": 0.021912283999995452,
+            "ops": 73.31454019991317,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -50847,6 +52464,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -51486,6 +53115,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.08095190599999569,
+            "mean": 0.08405588074999315,
+            "min": 0.04997247499994728,
+            "max": 0.14778893299995843,
+            "ops": 11.89684756232932,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -51581,6 +53222,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -52220,6 +53873,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0668861329999686,
+            "mean": 0.06586068740741287,
+            "min": 0.03699346000001924,
+            "max": 0.11630008000003045,
+            "ops": 15.18356457189735,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -52315,6 +53980,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -52954,6 +54631,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.09524955899999554,
+            "mean": 0.09490779208333322,
+            "min": 0.0643459589999793,
+            "max": 0.14002434700000777,
+            "ops": 10.53654265944735,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -53049,6 +54738,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -53688,6 +55389,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.001772501999994347,
+            "mean": 0.001670090448690075,
+            "min": 0.0010749660000328731,
+            "max": 0.0023840839999706986,
+            "ops": 598.7699652940017,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -53783,6 +55496,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -54422,6 +56147,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.004866601500026491,
+            "mean": 0.00467532697777718,
+            "min": 0.0026874680000332773,
+            "max": 0.006997610999974313,
+            "ops": 213.88878355529187,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -54517,6 +56254,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -55156,6 +56905,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0024901310000018384,
+            "mean": 0.0031777722474245268,
+            "min": 0.0020946889999891027,
+            "max": 0.0064668840000194905,
+            "ops": 314.68586233971456,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -55251,6 +57012,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -55890,6 +57663,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.008427833000013152,
+            "mean": 0.008290324594341045,
+            "min": 0.004562445000033222,
+            "max": 0.012942626999972617,
+            "ops": 120.62253879451202,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -55985,6 +57770,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -56624,6 +58421,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.014696814000046743,
+            "mean": 0.015455805512196892,
+            "min": 0.010394165000036537,
+            "max": 0.023050673000000188,
+            "ops": 64.70060710914444,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -56719,6 +58528,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -57358,6 +59179,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.017898248999983934,
+            "mean": 0.01699364116363685,
+            "min": 0.009478264999984276,
+            "max": 0.024718219999954272,
+            "ops": 58.84554053899933,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -57453,6 +59286,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -58092,6 +59937,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.06449223599997822,
+            "mean": 0.06263659513332792,
+            "min": 0.043983484999955635,
+            "max": 0.08398130899996659,
+            "ops": 15.965107903317627,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -58187,6 +60044,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -58826,6 +60695,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.1144813230000068,
+            "mean": 0.1321579117142895,
+            "min": 0.09954439199998433,
+            "max": 0.20015254800000548,
+            "ops": 7.566705519393248,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -58921,6 +60802,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -59560,6 +61453,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.10850652500002411,
+            "mean": 0.11332962112501122,
+            "min": 0.07931594399997266,
+            "max": 0.14255701600001203,
+            "ops": 8.823818433990208,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -59655,6 +61560,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -60294,6 +62211,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.006924579000042286,
+            "mean": 0.007133593150443284,
+            "min": 0.004644200999962322,
+            "max": 0.011481703999947968,
+            "ops": 140.1818100514829,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -60389,6 +62318,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -61028,6 +62969,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.006794734999999719,
+            "mean": 0.007673791499998472,
+            "min": 0.0057093270000336815,
+            "max": 0.012705022999966786,
+            "ops": 130.31367870761136,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -61123,6 +63076,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -61762,6 +63727,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.009353147000012996,
+            "mean": 0.008960486383840578,
+            "min": 0.005356229000028634,
+            "max": 0.012862380000001394,
+            "ops": 111.60108471381744,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -61857,6 +63834,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -62496,6 +64485,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.011478458999988561,
+            "mean": 0.011650059425003434,
+            "min": 0.007270235999953911,
+            "max": 0.015451708000000508,
+            "ops": 85.8364720315326,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -62591,6 +64592,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -63230,6 +65243,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.009166421499998023,
+            "mean": 0.00871081100793601,
+            "min": 0.005065784000009899,
+            "max": 0.012322835000020405,
+            "ops": 114.79987329411085,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -63325,6 +65350,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -63964,6 +66001,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.010404577999963749,
+            "mean": 0.010563214890000837,
+            "min": 0.006331190000025799,
+            "max": 0.01576380699998481,
+            "ops": 94.66814889343985,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -64059,6 +66108,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -64698,6 +66759,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.011984476999998606,
+            "mean": 0.01190969834782749,
+            "min": 0.008195291000049565,
+            "max": 0.01544576000003417,
+            "ops": 83.96518289503236,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -64793,6 +66866,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -65432,6 +67517,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.017251568000006046,
+            "mean": 0.016996501780479265,
+            "min": 0.010731845999998768,
+            "max": 0.024262460000045394,
+            "ops": 58.83563646894179,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -65527,6 +67624,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -66164,6 +68273,18 @@
             "min": 0.06159870600004069,
             "max": 0.14117164200001753,
             "ops": 11.668909744719432,
+            "peak_memory": null,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.070656477,
+            "mean": 0.06955145761537551,
+            "min": 0.05735168899997234,
+            "max": 0.08528203600002371,
+            "ops": 14.377843891210317,
             "peak_memory": null,
             "value": null
           }
@@ -66805,6 +68926,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.09821005499998137,
+            "mean": 0.0968150656666656,
+            "min": 0.07961211000002777,
+            "max": 0.10858301500002199,
+            "ops": 10.328970941805702,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -66903,6 +69036,18 @@
             "peak_memory": 1632923648.0,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
+            "value": null
+          }
         }
       ]
     },
@@ -66999,6 +69144,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -67639,6 +69796,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.1095203820000279,
+            "mean": 0.10740962907693057,
+            "min": 0.08845101100001784,
+            "max": 0.12508659200000238,
+            "ops": 9.310152251654875,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -67735,6 +69904,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -68372,6 +70553,18 @@
             "min": 0.06295401300002368,
             "max": 0.09567112000001998,
             "ops": 13.191930853093547,
+            "peak_memory": null,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.06908990099998391,
+            "mean": 0.06751142540000123,
+            "min": 0.05671113400001104,
+            "max": 0.07864907099997254,
+            "ops": 14.812307606824458,
             "peak_memory": null,
             "value": null
           }
@@ -69013,6 +71206,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0872596185000134,
+            "mean": 0.08618769800000906,
+            "min": 0.06250694100003784,
+            "max": 0.10649126100003059,
+            "ops": 11.602583932568834,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -69111,6 +71316,18 @@
             "peak_memory": 1632923648.0,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
+            "value": null
+          }
         }
       ]
     },
@@ -69207,6 +71424,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -69847,6 +72076,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.0995384944999671,
+            "mean": 0.09513073159998271,
+            "min": 0.07286450999998806,
+            "max": 0.10908506699996678,
+            "ops": 10.511850200048096,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -69943,6 +72184,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -70580,6 +72833,18 @@
             "min": 0.06178274199999123,
             "max": 0.08208789899998692,
             "ops": 13.68175266425722,
+            "peak_memory": null,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.07897123200001488,
+            "mean": 0.07673149869231548,
+            "min": 0.06195301700000755,
+            "max": 0.08519048099998372,
+            "ops": 13.032457557096407,
             "peak_memory": null,
             "value": null
           }
@@ -71221,6 +73486,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.10458128599998417,
+            "mean": 0.10279595290908942,
+            "min": 0.0924670180000362,
+            "max": 0.11453428299995494,
+            "ops": 9.728009437145634,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -71319,6 +73596,18 @@
             "peak_memory": 1632923648.0,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
+            "value": null
+          }
         }
       ]
     },
@@ -71415,6 +73704,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
@@ -72055,6 +74356,18 @@
             "peak_memory": null,
             "value": null
           }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": 0.09058342399998764,
+            "mean": 0.09479426972728272,
+            "min": 0.07559091699999954,
+            "max": 0.11993772100004207,
+            "ops": 10.549160860428996,
+            "peak_memory": null,
+            "value": null
+          }
         }
       ]
     },
@@ -72151,6 +74464,18 @@
             "max": null,
             "ops": null,
             "peak_memory": 1632923648.0,
+            "value": null
+          }
+        },
+        {
+          "run_id": "4d74364b309e407882b49151203083de",
+          "metrics": {
+            "median": null,
+            "mean": null,
+            "min": null,
+            "max": null,
+            "ops": null,
+            "peak_memory": 1633198080.0,
             "value": null
           }
         }
