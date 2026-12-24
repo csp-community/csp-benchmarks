@@ -2483,8 +2483,8 @@
       "name": "test_baselib_operation[delay-1000]",
       "group": "baselib",
       "parameters": {
-        "num_ticks": 1000,
-        "operation": "delay"
+        "operation": "delay",
+        "num_ticks": 1000
       },
       "unit": "seconds",
       "series": [
@@ -3241,8 +3241,8 @@
       "name": "test_baselib_operation[filter-1000]",
       "group": "baselib",
       "parameters": {
-        "num_ticks": 1000,
-        "operation": "filter"
+        "operation": "filter",
+        "num_ticks": 1000
       },
       "unit": "seconds",
       "series": [
@@ -3999,8 +3999,8 @@
       "name": "test_baselib_operation[flatten-1000]",
       "group": "baselib",
       "parameters": {
-        "num_ticks": 1000,
-        "operation": "flatten"
+        "operation": "flatten",
+        "num_ticks": 1000
       },
       "unit": "seconds",
       "series": [
@@ -4757,8 +4757,8 @@
       "name": "test_baselib_operation[merge-1000]",
       "group": "baselib",
       "parameters": {
-        "num_ticks": 1000,
-        "operation": "merge"
+        "operation": "merge",
+        "num_ticks": 1000
       },
       "unit": "seconds",
       "series": [
@@ -5515,8 +5515,8 @@
       "name": "test_baselib_operation[sample-1000]",
       "group": "baselib",
       "parameters": {
-        "num_ticks": 1000,
-        "operation": "sample"
+        "operation": "sample",
+        "num_ticks": 1000
       },
       "unit": "seconds",
       "series": [
@@ -6273,8 +6273,8 @@
       "name": "test_baselib_operation[delay-10000]",
       "group": "baselib",
       "parameters": {
-        "num_ticks": 10000,
-        "operation": "delay"
+        "operation": "delay",
+        "num_ticks": 10000
       },
       "unit": "seconds",
       "series": [
@@ -7031,8 +7031,8 @@
       "name": "test_baselib_operation[filter-10000]",
       "group": "baselib",
       "parameters": {
-        "num_ticks": 10000,
-        "operation": "filter"
+        "operation": "filter",
+        "num_ticks": 10000
       },
       "unit": "seconds",
       "series": [
@@ -7789,8 +7789,8 @@
       "name": "test_baselib_operation[flatten-10000]",
       "group": "baselib",
       "parameters": {
-        "num_ticks": 10000,
-        "operation": "flatten"
+        "operation": "flatten",
+        "num_ticks": 10000
       },
       "unit": "seconds",
       "series": [
@@ -8547,8 +8547,8 @@
       "name": "test_baselib_operation[merge-10000]",
       "group": "baselib",
       "parameters": {
-        "num_ticks": 10000,
-        "operation": "merge"
+        "operation": "merge",
+        "num_ticks": 10000
       },
       "unit": "seconds",
       "series": [
@@ -9305,8 +9305,8 @@
       "name": "test_baselib_operation[sample-10000]",
       "group": "baselib",
       "parameters": {
-        "num_ticks": 10000,
-        "operation": "sample"
+        "operation": "sample",
+        "num_ticks": 10000
       },
       "unit": "seconds",
       "series": [
@@ -10063,8 +10063,8 @@
       "name": "test_baselib_operation[delay-100000]",
       "group": "baselib",
       "parameters": {
-        "num_ticks": 100000,
-        "operation": "delay"
+        "operation": "delay",
+        "num_ticks": 100000
       },
       "unit": "seconds",
       "series": [
@@ -10821,8 +10821,8 @@
       "name": "test_baselib_operation[filter-100000]",
       "group": "baselib",
       "parameters": {
-        "num_ticks": 100000,
-        "operation": "filter"
+        "operation": "filter",
+        "num_ticks": 100000
       },
       "unit": "seconds",
       "series": [
@@ -11579,8 +11579,8 @@
       "name": "test_baselib_operation[flatten-100000]",
       "group": "baselib",
       "parameters": {
-        "num_ticks": 100000,
-        "operation": "flatten"
+        "operation": "flatten",
+        "num_ticks": 100000
       },
       "unit": "seconds",
       "series": [
@@ -12337,8 +12337,8 @@
       "name": "test_baselib_operation[merge-100000]",
       "group": "baselib",
       "parameters": {
-        "num_ticks": 100000,
-        "operation": "merge"
+        "operation": "merge",
+        "num_ticks": 100000
       },
       "unit": "seconds",
       "series": [
@@ -13095,8 +13095,8 @@
       "name": "test_baselib_operation[sample-100000]",
       "group": "baselib",
       "parameters": {
-        "num_ticks": 100000,
-        "operation": "sample"
+        "operation": "sample",
+        "num_ticks": 100000
       },
       "unit": "seconds",
       "series": [
@@ -13853,8 +13853,8 @@
       "name": "test_curve[load-100]",
       "group": "baselib",
       "parameters": {
-        "num_points": 100,
-        "processing": false
+        "processing": false,
+        "num_points": 100
       },
       "unit": "seconds",
       "series": [
@@ -14611,8 +14611,8 @@
       "name": "test_curve[processing-100]",
       "group": "baselib",
       "parameters": {
-        "num_points": 100,
-        "processing": true
+        "processing": true,
+        "num_points": 100
       },
       "unit": "seconds",
       "series": [
@@ -15369,8 +15369,8 @@
       "name": "test_curve[load-1000]",
       "group": "baselib",
       "parameters": {
-        "num_points": 1000,
-        "processing": false
+        "processing": false,
+        "num_points": 1000
       },
       "unit": "seconds",
       "series": [
@@ -16127,8 +16127,8 @@
       "name": "test_curve[processing-1000]",
       "group": "baselib",
       "parameters": {
-        "num_points": 1000,
-        "processing": true
+        "processing": true,
+        "num_points": 1000
       },
       "unit": "seconds",
       "series": [
@@ -16885,8 +16885,8 @@
       "name": "test_curve[load-10000]",
       "group": "baselib",
       "parameters": {
-        "num_points": 10000,
-        "processing": false
+        "processing": false,
+        "num_points": 10000
       },
       "unit": "seconds",
       "series": [
@@ -17643,8 +17643,8 @@
       "name": "test_curve[processing-10000]",
       "group": "baselib",
       "parameters": {
-        "num_points": 10000,
-        "processing": true
+        "processing": true,
+        "num_points": 10000
       },
       "unit": "seconds",
       "series": [
@@ -24449,8 +24449,8 @@
       "name": "test_fan_in_graph[100-10]",
       "group": "core",
       "parameters": {
-        "num_nodes": 10,
-        "num_ticks": 100
+        "num_ticks": 100,
+        "num_nodes": 10
       },
       "unit": "seconds",
       "series": [
@@ -25098,8 +25098,8 @@
       "name": "test_fan_in_graph[1000-10]",
       "group": "core",
       "parameters": {
-        "num_nodes": 10,
-        "num_ticks": 1000
+        "num_ticks": 1000,
+        "num_nodes": 10
       },
       "unit": "seconds",
       "series": [
@@ -25747,8 +25747,8 @@
       "name": "test_fan_in_graph[10000-10]",
       "group": "core",
       "parameters": {
-        "num_nodes": 10,
-        "num_ticks": 10000
+        "num_ticks": 10000,
+        "num_nodes": 10
       },
       "unit": "seconds",
       "series": [
@@ -26723,8 +26723,8 @@
       "name": "test_fan_in_graph[100-100]",
       "group": "core",
       "parameters": {
-        "num_nodes": 100,
-        "num_ticks": 100
+        "num_ticks": 100,
+        "num_nodes": 100
       },
       "unit": "seconds",
       "series": [
@@ -27372,8 +27372,8 @@
       "name": "test_fan_in_graph[1000-100]",
       "group": "core",
       "parameters": {
-        "num_nodes": 100,
-        "num_ticks": 1000
+        "num_ticks": 1000,
+        "num_nodes": 100
       },
       "unit": "seconds",
       "series": [
@@ -28021,8 +28021,8 @@
       "name": "test_fan_in_graph[10000-100]",
       "group": "core",
       "parameters": {
-        "num_nodes": 100,
-        "num_ticks": 10000
+        "num_ticks": 10000,
+        "num_nodes": 100
       },
       "unit": "seconds",
       "series": [
@@ -28997,8 +28997,8 @@
       "name": "test_fan_in_graph[100-1000]",
       "group": "core",
       "parameters": {
-        "num_nodes": 1000,
-        "num_ticks": 100
+        "num_ticks": 100,
+        "num_nodes": 1000
       },
       "unit": "seconds",
       "series": [
@@ -29646,8 +29646,8 @@
       "name": "test_fan_in_graph[1000-1000]",
       "group": "core",
       "parameters": {
-        "num_nodes": 1000,
-        "num_ticks": 1000
+        "num_ticks": 1000,
+        "num_nodes": 1000
       },
       "unit": "seconds",
       "series": [
@@ -30295,8 +30295,8 @@
       "name": "test_fan_in_graph[10000-1000]",
       "group": "core",
       "parameters": {
-        "num_nodes": 1000,
-        "num_ticks": 10000
+        "num_ticks": 10000,
+        "num_nodes": 1000
       },
       "unit": "seconds",
       "series": [
@@ -31271,8 +31271,8 @@
       "name": "test_fan_out_graph[100-10]",
       "group": "core",
       "parameters": {
-        "num_nodes": 10,
-        "num_ticks": 100
+        "num_ticks": 100,
+        "num_nodes": 10
       },
       "unit": "seconds",
       "series": [
@@ -31920,8 +31920,8 @@
       "name": "test_fan_out_graph[1000-10]",
       "group": "core",
       "parameters": {
-        "num_nodes": 10,
-        "num_ticks": 1000
+        "num_ticks": 1000,
+        "num_nodes": 10
       },
       "unit": "seconds",
       "series": [
@@ -32569,8 +32569,8 @@
       "name": "test_fan_out_graph[10000-10]",
       "group": "core",
       "parameters": {
-        "num_nodes": 10,
-        "num_ticks": 10000
+        "num_ticks": 10000,
+        "num_nodes": 10
       },
       "unit": "seconds",
       "series": [
@@ -33545,8 +33545,8 @@
       "name": "test_fan_out_graph[100-100]",
       "group": "core",
       "parameters": {
-        "num_nodes": 100,
-        "num_ticks": 100
+        "num_ticks": 100,
+        "num_nodes": 100
       },
       "unit": "seconds",
       "series": [
@@ -34194,8 +34194,8 @@
       "name": "test_fan_out_graph[1000-100]",
       "group": "core",
       "parameters": {
-        "num_nodes": 100,
-        "num_ticks": 1000
+        "num_ticks": 1000,
+        "num_nodes": 100
       },
       "unit": "seconds",
       "series": [
@@ -34843,8 +34843,8 @@
       "name": "test_fan_out_graph[10000-100]",
       "group": "core",
       "parameters": {
-        "num_nodes": 100,
-        "num_ticks": 10000
+        "num_ticks": 10000,
+        "num_nodes": 100
       },
       "unit": "seconds",
       "series": [
@@ -35819,8 +35819,8 @@
       "name": "test_fan_out_graph[100-1000]",
       "group": "core",
       "parameters": {
-        "num_nodes": 1000,
-        "num_ticks": 100
+        "num_ticks": 100,
+        "num_nodes": 1000
       },
       "unit": "seconds",
       "series": [
@@ -36468,8 +36468,8 @@
       "name": "test_fan_out_graph[1000-1000]",
       "group": "core",
       "parameters": {
-        "num_nodes": 1000,
-        "num_ticks": 1000
+        "num_ticks": 1000,
+        "num_nodes": 1000
       },
       "unit": "seconds",
       "series": [
@@ -37117,8 +37117,8 @@
       "name": "test_fan_out_graph[10000-1000]",
       "group": "core",
       "parameters": {
-        "num_nodes": 1000,
-        "num_ticks": 10000
+        "num_ticks": 10000,
+        "num_nodes": 1000
       },
       "unit": "seconds",
       "series": [
@@ -38093,8 +38093,8 @@
       "name": "test_linear_graph[100-10]",
       "group": "core",
       "parameters": {
-        "num_nodes": 10,
-        "num_ticks": 100
+        "num_ticks": 100,
+        "num_nodes": 10
       },
       "unit": "seconds",
       "series": [
@@ -38742,8 +38742,8 @@
       "name": "test_linear_graph[1000-10]",
       "group": "core",
       "parameters": {
-        "num_nodes": 10,
-        "num_ticks": 1000
+        "num_ticks": 1000,
+        "num_nodes": 10
       },
       "unit": "seconds",
       "series": [
@@ -39391,8 +39391,8 @@
       "name": "test_linear_graph[10000-10]",
       "group": "core",
       "parameters": {
-        "num_nodes": 10,
-        "num_ticks": 10000
+        "num_ticks": 10000,
+        "num_nodes": 10
       },
       "unit": "seconds",
       "series": [
@@ -40367,8 +40367,8 @@
       "name": "test_linear_graph[100-100]",
       "group": "core",
       "parameters": {
-        "num_nodes": 100,
-        "num_ticks": 100
+        "num_ticks": 100,
+        "num_nodes": 100
       },
       "unit": "seconds",
       "series": [
@@ -41016,8 +41016,8 @@
       "name": "test_linear_graph[1000-100]",
       "group": "core",
       "parameters": {
-        "num_nodes": 100,
-        "num_ticks": 1000
+        "num_ticks": 1000,
+        "num_nodes": 100
       },
       "unit": "seconds",
       "series": [
@@ -41665,8 +41665,8 @@
       "name": "test_linear_graph[10000-100]",
       "group": "core",
       "parameters": {
-        "num_nodes": 100,
-        "num_ticks": 10000
+        "num_ticks": 10000,
+        "num_nodes": 100
       },
       "unit": "seconds",
       "series": [
@@ -42641,8 +42641,8 @@
       "name": "test_linear_graph[100-1000]",
       "group": "core",
       "parameters": {
-        "num_nodes": 1000,
-        "num_ticks": 100
+        "num_ticks": 100,
+        "num_nodes": 1000
       },
       "unit": "seconds",
       "series": [
@@ -43290,8 +43290,8 @@
       "name": "test_linear_graph[1000-1000]",
       "group": "core",
       "parameters": {
-        "num_nodes": 1000,
-        "num_ticks": 1000
+        "num_ticks": 1000,
+        "num_nodes": 1000
       },
       "unit": "seconds",
       "series": [
@@ -43939,8 +43939,8 @@
       "name": "test_linear_graph[10000-1000]",
       "group": "core",
       "parameters": {
-        "num_nodes": 1000,
-        "num_ticks": 10000
+        "num_ticks": 10000,
+        "num_nodes": 1000
       },
       "unit": "seconds",
       "series": [
@@ -47939,8 +47939,8 @@
       "name": "test_accumulator_operation[accum-1000]",
       "group": "math",
       "parameters": {
-        "num_ticks": 1000,
-        "operation": "accum"
+        "operation": "accum",
+        "num_ticks": 1000
       },
       "unit": "seconds",
       "series": [
@@ -48697,8 +48697,8 @@
       "name": "test_accumulator_operation[count-1000]",
       "group": "math",
       "parameters": {
-        "num_ticks": 1000,
-        "operation": "count"
+        "operation": "count",
+        "num_ticks": 1000
       },
       "unit": "seconds",
       "series": [
@@ -49455,8 +49455,8 @@
       "name": "test_accumulator_operation[diff-1000]",
       "group": "math",
       "parameters": {
-        "num_ticks": 1000,
-        "operation": "diff"
+        "operation": "diff",
+        "num_ticks": 1000
       },
       "unit": "seconds",
       "series": [
@@ -50213,8 +50213,8 @@
       "name": "test_accumulator_operation[accum-10000]",
       "group": "math",
       "parameters": {
-        "num_ticks": 10000,
-        "operation": "accum"
+        "operation": "accum",
+        "num_ticks": 10000
       },
       "unit": "seconds",
       "series": [
@@ -50971,8 +50971,8 @@
       "name": "test_accumulator_operation[count-10000]",
       "group": "math",
       "parameters": {
-        "num_ticks": 10000,
-        "operation": "count"
+        "operation": "count",
+        "num_ticks": 10000
       },
       "unit": "seconds",
       "series": [
@@ -51729,8 +51729,8 @@
       "name": "test_accumulator_operation[diff-10000]",
       "group": "math",
       "parameters": {
-        "num_ticks": 10000,
-        "operation": "diff"
+        "operation": "diff",
+        "num_ticks": 10000
       },
       "unit": "seconds",
       "series": [
@@ -52487,8 +52487,8 @@
       "name": "test_accumulator_operation[accum-100000]",
       "group": "math",
       "parameters": {
-        "num_ticks": 100000,
-        "operation": "accum"
+        "operation": "accum",
+        "num_ticks": 100000
       },
       "unit": "seconds",
       "series": [
@@ -53245,8 +53245,8 @@
       "name": "test_accumulator_operation[count-100000]",
       "group": "math",
       "parameters": {
-        "num_ticks": 100000,
-        "operation": "count"
+        "operation": "count",
+        "num_ticks": 100000
       },
       "unit": "seconds",
       "series": [
@@ -54003,8 +54003,8 @@
       "name": "test_accumulator_operation[diff-100000]",
       "group": "math",
       "parameters": {
-        "num_ticks": 100000,
-        "operation": "diff"
+        "operation": "diff",
+        "num_ticks": 100000
       },
       "unit": "seconds",
       "series": [
@@ -54761,8 +54761,8 @@
       "name": "test_math_operation[abs-1000]",
       "group": "math",
       "parameters": {
-        "num_ticks": 1000,
-        "operation": "abs"
+        "operation": "abs",
+        "num_ticks": 1000
       },
       "unit": "seconds",
       "series": [
@@ -55519,8 +55519,8 @@
       "name": "test_math_operation[arithmetic-1000]",
       "group": "math",
       "parameters": {
-        "num_ticks": 1000,
-        "operation": "arithmetic"
+        "operation": "arithmetic",
+        "num_ticks": 1000
       },
       "unit": "seconds",
       "series": [
@@ -56277,8 +56277,8 @@
       "name": "test_math_operation[comparisons-1000]",
       "group": "math",
       "parameters": {
-        "num_ticks": 1000,
-        "operation": "comparisons"
+        "operation": "comparisons",
+        "num_ticks": 1000
       },
       "unit": "seconds",
       "series": [
@@ -57035,8 +57035,8 @@
       "name": "test_math_operation[abs-10000]",
       "group": "math",
       "parameters": {
-        "num_ticks": 10000,
-        "operation": "abs"
+        "operation": "abs",
+        "num_ticks": 10000
       },
       "unit": "seconds",
       "series": [
@@ -57793,8 +57793,8 @@
       "name": "test_math_operation[arithmetic-10000]",
       "group": "math",
       "parameters": {
-        "num_ticks": 10000,
-        "operation": "arithmetic"
+        "operation": "arithmetic",
+        "num_ticks": 10000
       },
       "unit": "seconds",
       "series": [
@@ -58551,8 +58551,8 @@
       "name": "test_math_operation[comparisons-10000]",
       "group": "math",
       "parameters": {
-        "num_ticks": 10000,
-        "operation": "comparisons"
+        "operation": "comparisons",
+        "num_ticks": 10000
       },
       "unit": "seconds",
       "series": [
@@ -59309,8 +59309,8 @@
       "name": "test_math_operation[abs-100000]",
       "group": "math",
       "parameters": {
-        "num_ticks": 100000,
-        "operation": "abs"
+        "operation": "abs",
+        "num_ticks": 100000
       },
       "unit": "seconds",
       "series": [
@@ -60067,8 +60067,8 @@
       "name": "test_math_operation[arithmetic-100000]",
       "group": "math",
       "parameters": {
-        "num_ticks": 100000,
-        "operation": "arithmetic"
+        "operation": "arithmetic",
+        "num_ticks": 100000
       },
       "unit": "seconds",
       "series": [
@@ -60825,8 +60825,8 @@
       "name": "test_math_operation[comparisons-100000]",
       "group": "math",
       "parameters": {
-        "num_ticks": 100000,
-        "operation": "comparisons"
+        "operation": "comparisons",
+        "num_ticks": 100000
       },
       "unit": "seconds",
       "series": [
@@ -61583,8 +61583,8 @@
       "name": "test_stats_scaling[mean-10]",
       "group": "stats",
       "parameters": {
-        "array_size": 10,
-        "function": "mean"
+        "function": "mean",
+        "array_size": 10
       },
       "unit": "seconds",
       "series": [
@@ -62341,8 +62341,8 @@
       "name": "test_stats_scaling[stddev-10]",
       "group": "stats",
       "parameters": {
-        "array_size": 10,
-        "function": "stddev"
+        "function": "stddev",
+        "array_size": 10
       },
       "unit": "seconds",
       "series": [
@@ -63099,8 +63099,8 @@
       "name": "test_stats_scaling[mean-100]",
       "group": "stats",
       "parameters": {
-        "array_size": 100,
-        "function": "mean"
+        "function": "mean",
+        "array_size": 100
       },
       "unit": "seconds",
       "series": [
@@ -63857,8 +63857,8 @@
       "name": "test_stats_scaling[stddev-100]",
       "group": "stats",
       "parameters": {
-        "array_size": 100,
-        "function": "stddev"
+        "function": "stddev",
+        "array_size": 100
       },
       "unit": "seconds",
       "series": [
@@ -64615,8 +64615,8 @@
       "name": "test_stats_scaling[mean-50]",
       "group": "stats",
       "parameters": {
-        "array_size": 50,
-        "function": "mean"
+        "function": "mean",
+        "array_size": 50
       },
       "unit": "seconds",
       "series": [
@@ -65373,8 +65373,8 @@
       "name": "test_stats_scaling[stddev-50]",
       "group": "stats",
       "parameters": {
-        "array_size": 50,
-        "function": "stddev"
+        "function": "stddev",
+        "array_size": 50
       },
       "unit": "seconds",
       "series": [
@@ -66131,8 +66131,8 @@
       "name": "test_stats_scaling[mean-500]",
       "group": "stats",
       "parameters": {
-        "array_size": 500,
-        "function": "mean"
+        "function": "mean",
+        "array_size": 500
       },
       "unit": "seconds",
       "series": [
@@ -66889,8 +66889,8 @@
       "name": "test_stats_scaling[stddev-500]",
       "group": "stats",
       "parameters": {
-        "array_size": 500,
-        "function": "stddev"
+        "function": "stddev",
+        "array_size": 500
       },
       "unit": "seconds",
       "series": [
@@ -67647,8 +67647,8 @@
       "name": "test_stats[100-median-100]",
       "group": "stats",
       "parameters": {
-        "function": "median",
         "interval": 100,
+        "function": "median",
         "array_size": 100
       },
       "unit": "seconds",
@@ -68297,8 +68297,8 @@
       "name": "test_stats[1000-median-100]",
       "group": "stats",
       "parameters": {
-        "function": "median",
         "interval": 1000,
+        "function": "median",
         "array_size": 100
       },
       "unit": "seconds",
@@ -69167,8 +69167,8 @@
       "name": "test_stats[500-median-100]",
       "group": "stats",
       "parameters": {
-        "function": "median",
         "interval": 500,
+        "function": "median",
         "array_size": 100
       },
       "unit": "seconds",
@@ -69927,8 +69927,8 @@
       "name": "test_stats[100-quantile-100]",
       "group": "stats",
       "parameters": {
-        "function": "quantile",
         "interval": 100,
+        "function": "quantile",
         "array_size": 100
       },
       "unit": "seconds",
@@ -70577,8 +70577,8 @@
       "name": "test_stats[1000-quantile-100]",
       "group": "stats",
       "parameters": {
-        "function": "quantile",
         "interval": 1000,
+        "function": "quantile",
         "array_size": 100
       },
       "unit": "seconds",
@@ -71447,8 +71447,8 @@
       "name": "test_stats[500-quantile-100]",
       "group": "stats",
       "parameters": {
-        "function": "quantile",
         "interval": 500,
+        "function": "quantile",
         "array_size": 100
       },
       "unit": "seconds",
@@ -72207,8 +72207,8 @@
       "name": "test_stats[100-rank-100]",
       "group": "stats",
       "parameters": {
-        "function": "rank",
         "interval": 100,
+        "function": "rank",
         "array_size": 100
       },
       "unit": "seconds",
@@ -72857,8 +72857,8 @@
       "name": "test_stats[1000-rank-100]",
       "group": "stats",
       "parameters": {
-        "function": "rank",
         "interval": 1000,
+        "function": "rank",
         "array_size": 100
       },
       "unit": "seconds",
@@ -73727,8 +73727,8 @@
       "name": "test_stats[500-rank-100]",
       "group": "stats",
       "parameters": {
-        "function": "rank",
         "interval": 500,
+        "function": "rank",
         "array_size": 100
       },
       "unit": "seconds",
