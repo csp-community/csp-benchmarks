@@ -60,8 +60,7 @@ concurrency:
   cancel-in-progress: true
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 jobs:
   # Quick local benchmarks for PRs
@@ -110,6 +109,8 @@ jobs:
 
   # Full benchmarks on Hetzner Cloud
   benchmark-hetzner:
+    permissions:
+      contents: write
     if: (github.event_name == 'workflow_dispatch' && github.event.inputs.use_hetzner == 'true') || (github.event_name == 'push' && github.ref == 'refs/heads/main')
     runs-on: ubuntu-latest
 
@@ -165,6 +166,8 @@ jobs:
 
   # Publish results to GitHub Pages
   publish-results:
+    permissions:
+      contents: write
     needs: [benchmark-hetzner, benchmark-local]
     if: github.event_name != 'pull_request' && always() && (needs.benchmark-hetzner.result == 'success' || needs.benchmark-local.result == 'success')
     runs-on: ubuntu-latest
